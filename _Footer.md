@@ -1,0 +1,1 @@
+_Latte is aimed to be a fully open source and free forever. | GOAL: 100% Shell_

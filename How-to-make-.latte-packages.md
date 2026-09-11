@@ -1,8 +1,14 @@
 # How to make a .latte package
 ## Setup
-To set up a .latte package, you simply need to put your files into a folder that mimics the root directory. The folder must have metadata.txt asa direct child, and you simply need to put the files wherever they need to be put after installation (for example, binaries or shell scripts go usually go into /bin. so you would make a folder called bin inside of your mock root folder, and simply put the file there.).
+To set up a .latte package, you simply need to put your files into a folder that mimics the root directory. The folder must have `metadata.txt` as a direct child of it. If it does not, then Latte won't know where to look when building it. 
+
+What is `metadata.txt`? we'll get to that later.
+###
+You simply need to put the files wherever they need to be put after installation (for example, binaries or shell scripts go usually go into /bin. so you would make a folder called bin inside of your mock root folder, and simply put the file there.).
+
+At this point, you should now have your files in their places, and now we can move on to `metadata.txt`.
 ### Metadata.txt
-Metadata.txt only has to have these 2 declarations in it so far:
+`metadata.txt` only has to have these 2 declarations in it so far:
 ```
 NAME="your-package-name"
 VERSION="your-package-version"
@@ -15,3 +21,11 @@ sudo latte build <path-to-your-mock-root-directory> <path to output folder>/<pac
 ```
 ###What did this do?
 The command just built your package from your package folder to a directory of your choosing. Isn't it easy?
+
+##How to test your your package
+To test out your package, just use:
+```
+sudo latte install <name-of-your-package>
+```
+###Congrats!
+You have a working .latte package.

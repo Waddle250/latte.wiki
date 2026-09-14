@@ -21,7 +21,7 @@ Save your metadata.txt, and now we can move on to the building process.
 ## Building the package
 To build a .latte package, you simply need an installation of latte installed, and you then need to run this command:
 ```
-sudo latte build <path-to-your-mock-root-directory> <path to output folder>/<package-name>.latte
+sudo latte build <"path-to-your-mock-root-directory"> <"path-to-output-folder>/<package-name">.latte
 ```
 ### What did this do?
 The command just built your package from your package folder to a directory of your choosing. Isn't it easy?

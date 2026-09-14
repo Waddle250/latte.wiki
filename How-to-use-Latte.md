@@ -19,4 +19,4 @@ Typing in `latte list` will list all of the packages you have installed with lat
 Typing in `latte version` will show you the version of latte you have installed. This is just for people who like being up to date, or for me to see if I put the right version in the release.
 
 ## `latte build`
-Using this command will build a package provided you have the directory for one and the right syntax in the command. [Go here to find out more about building these packages](https://github.com/Waddle250/latte/wiki/How-to-Build )
+Using this command will build a package provided you have the directory for one and the right syntax in the command. [Go here to find out more about building these packages](https://github.com/Waddle250/latte/wiki/How-to-make-.latte-packages)

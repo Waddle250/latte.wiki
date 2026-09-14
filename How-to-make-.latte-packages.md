@@ -3,10 +3,12 @@
 To set up a .latte package, you simply need to put your files into a folder that mimics the root directory. The folder must have `metadata.txt` as a direct child of it. If it does not, then Latte won't know where to look when building it. 
 
 What is `metadata.txt`? we'll get to that later.
-### Setup and Directory Structure
+
+## Setup and Directory Structure
 You simply need to put the files wherever they need to be put after installation (for example, binaries or shell scripts go usually go into /bin. so you would make a folder called bin inside of your mock root folder, and simply put the file there.).
 
 At this point, you should now have your files in their places, and now we can move on to `metadata.txt`.
+
 ### Metadata.txt
 `metadata.txt` only has to have these 2 declarations in it so far:
 ```

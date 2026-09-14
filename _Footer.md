@@ -1,1 +1,1 @@
-_Latte is aimed to be a fully open source and free forever. | Made by Waddle250_
+_Latte aims to be a fully open source and free forever. | Made by Waddle250_

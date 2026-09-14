@@ -1,4 +1,6 @@
 # How to make a .latte package
+>[!IMPORTANT]
+>You need an installation of Latte to do this.
 ## Introduction
 To set up a .latte package, you simply need to put your files into a folder that mimics the root directory. The folder must have `metadata.txt` as a direct child of it. If it does not, then Latte won't know where to look when building it. 
 

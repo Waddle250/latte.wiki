@@ -30,4 +30,4 @@ To test out your package, just use:
 sudo latte install <name-of-your-package>
 ```
 ## You did it... probably.
-You have a working .latte package.
+If it works, then good job. If it doesn't, try to follow the tutorial again and tell me if it needs better instructions.

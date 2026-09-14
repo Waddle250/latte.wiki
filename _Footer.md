@@ -1,1 +1,1 @@
-_Latte is aimed to be a fully open source and free forever. | GOAL: 100% Shell_
+_Latte is aimed to be a fully open source and free forever. | Made by Waddle250_

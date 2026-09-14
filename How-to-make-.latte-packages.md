@@ -27,5 +27,5 @@ To test out your package, just use:
 ```
 sudo latte install <name-of-your-package>
 ```
-###Congrats!
+## Congrats!
 You have a working .latte package.

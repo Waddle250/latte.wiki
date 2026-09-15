@@ -14,5 +14,3 @@ Latte's ultimate goal is to stay fully free and open source forever, and to be e
 The whole project is just my way of learning how to use Bash for programs. I've used Linux for a few years at this point, and what I saw in other package managers was that they didn't fully function on other distros that they were not targeted to, so Latte is my way of fixing that.
 
 You can [get started with Latte here.](https://github.com/Waddle250/latte/wiki/How-to-use-Latte)
-
-If you don't know what a command is, why are you here? Watch a tutorial or something and THEN come back.

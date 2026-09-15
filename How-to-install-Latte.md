@@ -1,4 +1,4 @@
-#Ok, so how do I install it?
+# Ok, so how do I install it?
 Installation of Latte is pretty simple provided you follow these instructions:
 
 1. Get BOTH files from the GitHub page. (latte and latte-update.latte)

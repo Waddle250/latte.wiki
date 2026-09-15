@@ -1,7 +1,7 @@
 # Ok, so how do I install it?
 Installation of Latte is pretty simple provided you follow these instructions:
 
-1. Get BOTH files from the GitHub page. (latte and latte-update.latte)
+1. Get BOTH files from [the GitHub page](https://github.com/Waddle250/latte/releases). (latte and latte-update.latte)
 2. Run `sudo <path-to-latte> install <path-to-latte-update.latte>`.
 3. Run `sudo latte version` and note the version you downloaded from my GitHub page.
 

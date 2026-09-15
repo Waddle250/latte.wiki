@@ -5,4 +5,4 @@ Installation of Latte is pretty simple provided you follow these instructions:
 2. Run `sudo <path-to-latte> install <path-to-latte-update.latte>`.
 3. Run `sudo latte version` and note the version you downloaded from my GitHub page.
 
-Latte should now be installed on your device. If you are trying this on Windows, do it in PowerShell if it supports it, or just use WSL.
+Latte should now be installed on your device. If you are trying this on Windows, use this in a VM. This is a Linux specific tool, and it may or may not work with `wsl` or Powershell

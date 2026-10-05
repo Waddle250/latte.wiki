@@ -20,3 +20,9 @@ Typing in `latte version` will show you the version of latte you have installed.
 
 ## `latte build`
 Using this command will build a package provided you have the directory for one and the right syntax in the command. [Go here to find out more about building these packages](https://github.com/Waddle250/latte/wiki/How-to-make-.latte-packages)
+
+## `latte inspect`
+Using this command will let you see the details of a package or any file that you use it on. This will `cat` the file and show you its checksum as well.
+
+## `latte help`
+This command will show syntax for each command. It's useful if you are new to latte, or if you forget a command.
